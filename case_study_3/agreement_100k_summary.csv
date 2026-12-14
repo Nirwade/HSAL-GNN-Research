@@ -1,0 +1,30 @@
+measure,value
+PAIRS (item_id + prequel_item_id),
+different pairs given by at least one model,11963
+given by all three models,2059/11963 (17.2%)
+  of these correct,1573/2059 (76.4%)
+given by exactly two,2533/11963 (21.2%)
+  of these correct,1219/2533 (48.1%)
+given by only one,7371/11963 (61.6%)
+  of these correct,1874/7371 (25.4%)
+ground-truth pairs found by no model,13274/17940 (74.0%)
+score when a pair counts if: all three agree,"precision 0.764, recall 0.088, F1 0.157"
+score when a pair counts if: majority vote (two or more models),"precision 0.608, recall 0.156, F1 0.248"
+score when a pair counts if: any model,"precision 0.390, recall 0.260, F1 0.312"
+BOOKS (full in-file answer of the book),
+books answered by all three models,20004/20040 (99.8%)
+all three same prequels,744/20004 (3.7%)
+  of these fully correct,603/744 (81.0%)
+"all three same, no in-file prequel",15026/20004 (75.1%)
+  of these fully correct,9173/15026 (61.0%)
+two models same,2943/20004 (14.7%)
+no agreement,1291/20004 (6.5%)
+"all three answered ""none"" (no EXTERNAL book either)",1626/20004 (8.1%)
+  of these correct,1434/1626 (88.2%)
+MODEL BY MODEL,
+"llama3.1_8b and mistral: pairs given by both, of pairs given by either",3038/10207 (29.8%)
+llama3.1_8b and mistral: books with the same answer,16511/20006 (82.5%)
+"llama3.1_8b and gemma2_9b: pairs given by both, of pairs given by either",3036/9773 (31.1%)
+llama3.1_8b and gemma2_9b: books with the same answer,16881/20007 (84.4%)
+"mistral and gemma2_9b: pairs given by both, of pairs given by either",2636/8538 (30.9%)
+mistral and gemma2_9b: books with the same answer,16886/20033 (84.3%)
